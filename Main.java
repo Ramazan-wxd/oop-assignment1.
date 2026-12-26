@@ -19,7 +19,6 @@ public class Main {
         System.out.println("Booked last seat: " + first.bookSeat());
         System.out.println("Booked seats: " + first.getBookedSeats());
         System.out.println("Extra booking: " + first.bookSeat());
-        System.out.println("Booking cancelled: " + first.cancelBooking());
         System.out.println("Seats left: " + first.availableSeats());
 
         second.cancelFlight();

@@ -71,14 +71,6 @@ public final class Flight {
         return true;
     }
 
-    public boolean cancelBooking() {
-        if (bookedSeats == 0) {
-            return false;
-        }
-        bookedSeats--;
-        return true;
-    }
-
     public void cancelFlight() {
         cancelled = true;
         bookedSeats = 0;
