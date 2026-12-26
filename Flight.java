@@ -86,7 +86,7 @@ public class Flight {
 
     @Override
     public String toString() {
-        String status = cancelled ? "cancelled" : availableSeats() + " seats left";
+        String status = cancelled ? "cancelled" : "Seats left: " + availableSeats();
         return "#" + id + " to " + destination + ", " + price + " KZT, " + status;
     }
 }
