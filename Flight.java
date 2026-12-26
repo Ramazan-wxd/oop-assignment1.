@@ -1,4 +1,4 @@
-public class Flight {
+public final class Flight {
     private static int nextId = 1;
 
     private final int id;
